@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Gytri — December 20–22</title>
+  <!-- Open Graph tags for a lovely WhatsApp / GitHub Pages link preview -->
+  <meta property="og:title" content="For the loveliest wife and mom - Happiest Birthday, Gytri!" />
+  <meta property="og:description" content="Three wintry, cozy days curated just for you (Dec 20–22). Tap to explore your birthday itinerary and pick your favorites." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Parisienne&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --night-deep: #0b1026;
+      --night-plum: #1d1438;
+      --night-rose: #331942;
+      --card-glass: rgba(24, 19, 48, 0.78);
+      --card-solid: #1b1636;
+      --card-soft: rgba(255, 255, 255, 0.06);
+      --rose-glow: #f29bc1;
+      --rose-accent: #e06c9f;
+      --lavender-glow: #d4bff9;
+      --gold-champagne: #f3d59b;
+      --gold-warm: #d4a656;
+      --mint-picked: #6ee7b7;
+      --mint-bg: rgba(16, 185, 129, 0.16);
+      --ink-light: #fdf7fb;
+      --ink-muted: #d6c8dc;
+      --border-starlight: rgba(243, 213, 155, 0.25);
+      --border-rose: rgba(242, 155, 193, 0.28);
+      --shadow-night: 0 18px 46px rgba(5, 7, 20, 0.55);
+      --shadow-drawer: -14px 0 44px rgba(4, 6, 18, 0.72);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(224, 108, 159, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 82% 20%, rgba(147, 112, 219, 0.24) 0%, transparent 46%),
+        radial-gradient(circle at 50% 90%, rgba(56, 36, 92, 0.45) 0%, transparent 55%),
+        linear-gradient(170deg, #090d20 0%, #151233 48%, #22153b 100%);
+      color: var(--ink-light);
+      min-height: 100vh;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* Typography Hierarchy: Great Vibes (Hero/Cover), Parisienne (Section/Day Script), Cormorant Garamond (Titles) */
+    .script-hero {
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+    .script-accent {
+      font-family: 'Parisienne', cursive;
+      font-weight: 400;
+    }
+    .serif-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Starlight & Falling Snowflakes */
+    .snow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #fff8e7;
+      box-shadow: 0 0 8px 2px rgba(243, 213, 155, 0.65);
+      animation: twinkle 4s infinite ease-in-out;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.9); }
+      50% { opacity: 0.95; transform: scale(1.3); }
+    }
+    .snowflake {
+      position: absolute;
+      top: -28px;
+      color: rgba(255, 255, 255, 0.88);
+      text-shadow: 0 0 10px rgba(242, 155, 193, 0.45);
+      user-select: none;
+      animation: snowFall linear infinite;
+    }
+    @keyframes snowFall {
+      0% { transform: translateY(-20px) translateX(0) rotate(0deg); opacity: 0; }
+      12% { opacity: 0.95; }
+      88% { opacity: 0.85; }
+      100% { transform: translateY(105vh) translateX(32px) rotate(360deg); opacity: 0; }
+    }
+
+    /* Tactile Wax-Seal Envelope Overlay */
+    .cover-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(224, 108, 159, 0.28), transparent 60%),
+        linear-gradient(155deg, #070a1a 0%, #191236 52%, #2d163d 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      transition: opacity 0.75s ease, visibility 0.75s ease;
+    }
+    .cover-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .envelope-card {
+      max-width: 680px;
+      width: 100%;
+      background: linear-gradient(180deg, rgba(31, 23, 61, 0.96) 0%, rgba(20, 15, 42, 0.98) 100%);
+      border: 1.5px solid rgba(243, 213, 155, 0.48);
+      border-radius: 30px;
+      padding: 50px 34px;
+      text-align: center;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.68), inset 0 0 40px rgba(242, 155, 193, 0.08);
+      position: relative;
+      backdrop-filter: blur(14px);
+    }
+    .envelope-card::before {
+      content: "";
+      position: absolute;
+      inset: 11px;
+      border: 1px solid rgba(242, 155, 193, 0.28);
+      border-radius: 21px;
+      pointer-events: none;
+    }
+    .cover-kicker {
+      font-family: 'Parisienne', cursive;
+      font-size: 1.45rem;
+      color: var(--gold-champagne);
+      margin-bottom: 12px;
+    }
+    .cover-greeting {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.55rem, 6vw, 4.1rem);
+      line-height: 1.18;
+      color: var(--rose-glow);
+      text-shadow: 0 4px 22px rgba(242, 155, 193, 0.35);
+      margin-bottom: 18px;
+      padding: 0 6px;
+    }
+    .cover-sub {
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+      max-width: 490px;
+      margin: 0 auto 30px;
+    }
+    .wax-seal-btn {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 11px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .wax-circle {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #e06c9f, #701d48 75%, #4a102f 100%);
+      border: 2.5px solid var(--gold-champagne);
+      box-shadow: 0 12px 30px rgba(224, 108, 159, 0.42), inset 0 2px 8px rgba(255, 255, 255, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff9f2;
+      font-family: 'Parisienne', cursive;
+      font-size: 1.65rem;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+    .wax-seal-btn:hover .wax-circle {
+      transform: scale(1.08);
+      box-shadow: 0 16px 36px rgba(242, 155, 193, 0.58);
+    }
+    .wax-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-champagne);
+    }
+
+    /* Main Container */
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 20px 18px 92px;
+    }
+
+    /* Top Sticky Bar */
+    .topbar {
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      background: rgba(21, 17, 45, 0.86);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-starlight);
+      border-radius: 999px;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 10px 28px rgba(4, 6, 18, 0.45);
+      margin-bottom: 26px;
+    }
+    .brand-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--rose-glow);
+      box-shadow: 0 0 10px var(--rose-glow);
+    }
+    .brand-title {
+      font-family: 'Parisienne', cursive;
+      font-size: 1.38rem;
+      color: var(--gold-champagne);
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .progress-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--rose-glow);
+      background: rgba(242, 155, 193, 0.14);
+      border: 1px solid rgba(242, 155, 193, 0.28);
+      padding: 6px 13px;
+      border-radius: 999px;
+    }
+    .alert-cta-btn {
+      background: linear-gradient(135deg, var(--rose-accent), #8a2be2);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 6px 18px rgba(224, 108, 159, 0.32);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .alert-cta-btn:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    /* Hero Banner */
+    .hero-header {
+      background: var(--card-glass);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-starlight);
+      border-radius: var(--radius-lg);
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-night);
+      margin-bottom: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--rose-glow), var(--gold-champagne), var(--lavender-glow));
+    }
+    .hero-date-badge {
+      font-family: 'Parisienne', cursive;
+      font-size: 1.45rem;
+      color: var(--gold-champagne);
+      margin-bottom: 8px;
+    }
+    .hero-header h1 {
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400;
+      font-size: clamp(2.55rem, 5.4vw, 4.1rem);
+      color: var(--rose-glow);
+      text-shadow: 0 4px 20px rgba(242, 155, 193, 0.28);
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+    .hero-header p {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-heading h2 {
+      font-family: 'Parisienne', cursive;
+      font-weight: 400;
+      font-size: 2.25rem;
+      color: var(--gold-champagne);
+    }
+    .section-heading span {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    /* 3-Day Summary Strip */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+    .summary-card {
+      background: var(--card-glass);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-rose);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-night);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .summary-day-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    .tag-d1 { background: rgba(242, 155, 193, 0.16); color: var(--rose-glow); }
+    .tag-d2 { background: rgba(212, 191, 249, 0.16); color: var(--lavender-glow); }
+    .tag-d3 { background: rgba(243, 213, 155, 0.18); color: var(--gold-champagne); }
+    .summary-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      color: var(--ink-light);
+      margin-top: 6px;
+    }
+    .summary-card p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+    .jump-link {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--gold-champagne);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .jump-link:hover { text-decoration: underline; }
+
+    /* Google Maps Explorer Section */
+    .map-section {
+      background: var(--card-glass);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-starlight);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-night);
+      margin-bottom: 38px;
+    }
+    .map-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .map-filter-btn {
+      border: 1px solid var(--border-rose);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--ink-light);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .map-filter-btn.active {
+      background: linear-gradient(135deg, var(--rose-accent), #6b3fa0);
+      color: #fff;
+      border-color: transparent;
+    }
+    .map-layout {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+    @media (max-width: 840px) {
+      .map-layout { grid-template-columns: 1fr; }
+    }
+    .gmap-frame-wrap {
+      border: 1px solid var(--border-rose);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      min-height: 360px;
+      background: #130f2b;
+      display: flex;
+      flex-direction: column;
+    }
+    .gmap-banner {
+      padding: 11px 15px;
+      background: rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid var(--border-rose);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.83rem;
+    }
+    .gmap-frame-wrap iframe {
+      width: 100%;
+      flex: 1;
+      min-height: 315px;
+      border: 0;
+    }
+    .map-legend-panel {
+      background: rgba(13, 10, 31, 0.65);
+      border: 1px solid var(--border-rose);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      max-height: 360px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .map-venue-row {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .map-venue-row:hover, .map-venue-row.active-pin {
+      border-color: var(--rose-glow);
+      background: rgba(242, 155, 193, 0.12);
+    }
+    .map-venue-row.is-picked {
+      border-left: 4px solid var(--mint-picked);
+    }
+    .pin-badge {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* Day Accordions & Expandable Slots */
+    .day-block {
+      margin-bottom: 36px;
+    }
+    .day-header-bar {
+      background: linear-gradient(135deg, rgba(138, 43, 107, 0.85) 0%, rgba(56, 26, 84, 0.92) 100%);
+      border: 1px solid var(--border-starlight);
+      color: #fff;
+      border-radius: var(--radius-md);
+      padding: 18px 24px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: var(--shadow-night);
+    }
+    .day-header-bar.d2-bar {
+      background: linear-gradient(135deg, rgba(88, 56, 138, 0.88) 0%, rgba(39, 25, 74, 0.94) 100%);
+    }
+    .day-header-bar.d3-bar {
+      background: linear-gradient(135deg, rgba(168, 58, 112, 0.88) 0%, rgba(74, 24, 66, 0.95) 100%);
+    }
+    .day-header-bar h3 {
+      font-family: 'Parisienne', cursive;
+      font-weight: 400;
+      font-size: 2.05rem;
+      color: var(--gold-champagne);
+      line-height: 1.2;
+    }
+    .day-header-bar span {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .slot-card {
+      background: var(--card-glass);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-rose);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      box-shadow: 0 8px 24px rgba(5, 7, 20, 0.35);
+      overflow: hidden;
+    }
+    .slot-header {
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.2s ease;
+    }
+    .slot-header:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .slot-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .slot-time {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--rose-glow);
+    }
+    .slot-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--ink-light);
+    }
+    .slot-status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .chosen-chip {
+      font-size: 0.79rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ink-muted);
+    }
+    .chosen-chip.has-choice {
+      background: var(--mint-bg);
+      border: 1px solid rgba(110, 231, 183, 0.35);
+      color: var(--mint-picked);
+    }
+    .expand-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid var(--border-rose);
+      color: var(--gold-champagne);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      transition: transform 0.25s ease;
+    }
+    .slot-card.open .expand-icon {
+      transform: rotate(180deg);
+      background: var(--rose-accent);
+      color: #fff;
+      border-color: var(--rose-accent);
+    }
+
+    .slot-body {
+      display: none;
+      padding: 0 22px 22px;
+      border-top: 1px solid var(--border-rose);
+      background: rgba(11, 9, 28, 0.45);
+    }
+    .slot-card.open .slot-body {
+      display: block;
+    }
+    .slot-intro {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin: 14px 0 16px;
+    }
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 14px;
+    }
+    .option-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1.5px solid rgba(242, 155, 193, 0.2);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+    .option-card:hover {
+      border-color: var(--gold-champagne);
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .option-card.selected {
+      border-color: var(--mint-picked);
+      background: rgba(16, 185, 129, 0.1);
+      box-shadow: 0 8px 22px rgba(16, 185, 129, 0.16);
+    }
+    .option-card h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--gold-champagne);
+      margin-bottom: 4px;
+    }
+    .option-neighborhood {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--rose-glow);
+      margin-bottom: 8px;
+    }
+    .option-desc {
+      font-size: 0.86rem;
+      color: var(--ink-light);
+      opacity: 0.92;
+    }
+    .option-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(242, 155, 193, 0.22);
+      flex-wrap: wrap;
+    }
+    .ext-link {
+      font-size: 0.79rem;
+      font-weight: 600;
+      color: var(--gold-champagne);
+      text-decoration: none;
+    }
+    .ext-link:hover { text-decoration: underline; }
+    .btn-row {
+      display: flex;
+      gap: 6px;
+    }
+    .details-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--ink-light);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .details-btn:hover { border-color: var(--gold-champagne); }
+    .pick-btn {
+      background: linear-gradient(135deg, var(--rose-accent), #7c3aed);
+      border: none;
+      color: #fff;
+      padding: 6px 13px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .option-card.selected .pick-btn {
+      background: #059669;
+    }
+
+    /* Slide-Over Side Panels */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 20, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 80;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease;
+    }
+    .drawer-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+    .side-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(470px, 100vw);
+      height: 100vh;
+      background: linear-gradient(180deg, #171333 0%, #100d24 100%);
+      border-left: 1px solid var(--border-starlight);
+      z-index: 90;
+      box-shadow: var(--shadow-drawer);
+      transform: translateX(100%);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .side-drawer.open {
+      transform: translateX(0);
+    }
+    .drawer-head {
+      padding: 22px 24px;
+      background: rgba(255, 255, 255, 0.04);
+      border-bottom: 1px solid var(--border-rose);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .drawer-head h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      color: var(--gold-champagne);
+    }
+    .close-drawer-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-rose);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ink-light);
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .drawer-body {
+      padding: 24px;
+      overflow-y: auto;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .drawer-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-rose);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .drawer-box h4 {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--rose-glow);
+      margin-bottom: 6px;
+    }
+    .drawer-foot {
+      padding: 18px 24px;
+      background: rgba(255, 255, 255, 0.04);
+      border-top: 1px solid var(--border-rose);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .primary-full-btn {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, var(--rose-accent), #7c3aed);
+      color: #fff;
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .primary-full-btn:hover { opacity: 0.95; }
+    .secondary-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .sec-btn {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-rose);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--ink-light);
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+    .sec-btn:hover { border-color: var(--gold-champagne); }
+
+    textarea, input[type="text"], input[type="email"], input[type="tel"] {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-rose);
+      background: rgba(11, 9, 28, 0.75);
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: var(--ink-light);
+    }
+    textarea::placeholder, input::placeholder {
+      color: rgba(214, 200, 220, 0.55);
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: linear-gradient(135deg, var(--rose-accent), #5b21b6);
+      color: #fff;
+      border: 1px solid var(--gold-champagne);
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      z-index: 120;
+      transition: transform 0.3s ease;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- Starlight & Gentle Falling Snowflakes -->
+  <div class="snow-layer" aria-hidden="true">
+    <div class="star" style="top:8%; left:12%; animation-delay:0s;"></div>
+    <div class="star" style="top:15%; left:74%; animation-delay:1.2s;"></div>
+    <div class="star" style="top:24%; left:42%; animation-delay:2.5s;"></div>
+    <div class="star" style="top:38%; left:88%; animation-delay:0.7s;"></div>
+    <div class="star" style="top:52%; left:19%; animation-delay:3.1s;"></div>
+    <div class="star" style="top:68%; left:65%; animation-delay:1.8s;"></div>
+    <div class="star" style="top:81%; left:29%; animation-delay:2.9s;"></div>
+
+    <div class="snowflake" style="left:6%; font-size:15px; animation-duration:13s; animation-delay:0s;">❄</div>
+    <div class="snowflake" style="left:18%; font-size:11px; animation-duration:16s; animation-delay:3s;">❅</div>
+    <div class="snowflake" style="left:31%; font-size:17px; animation-duration:14s; animation-delay:1.5s;">❆</div>
+    <div class="snowflake" style="left:47%; font-size:12px; animation-duration:17s; animation-delay:5s;">❄</div>
+    <div class="snowflake" style="left:63%; font-size:16px; animation-duration:12s; animation-delay:2.2s;">❅</div>
+    <div class="snowflake" style="left:78%; font-size:13px; animation-duration:15s; animation-delay:4.1s;">❆</div>
+    <div class="snowflake" style="left:91%; font-size:15px; animation-duration:13.5s; animation-delay:1s;">❄</div>
+  </div>
+
+  <!-- Tactile Wax-Seal Invitation Cover -->
+  <section class="cover-screen" id="coverScreen">
+    <div class="envelope-card">
+      <div class="cover-kicker">❄ December 20th – 22nd • A Starlit Winter Celebration ❄</div>
+      <h1 class="cover-greeting">For the loveliest wife and mom - Happiest Birthday, Gytri!</h1>
+      <p class="cover-sub">
+        Three wintry, cozy days curated just for you—from family adventures and a romantic date night to a home-cooked feast and birthday pampering. Break the wax seal to explore your itinerary and pick your favorites.
+      </p>
+      <button type="button" class="wax-seal-btn" onclick="openInvitation()" aria-label="Open Birthday Invitation">
+        <div class="wax-circle">20–22</div>
+        <span class="wax-label">Tap Seal to Open Invitation</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Main Invitation Suite -->
+  <div class="app-shell">
+    <!-- Sticky Top Navigation -->
+    <header class="topbar">
+      <div class="brand-pill">
+        <span class="brand-dot"></span>
+        <span class="brand-title">Gytri’s Birthday Suite • Dec 20–22</span>
+      </div>
+      <div class="topbar-actions">
+        <span class="progress-pill" id="progressPill">0 of 8 Chosen</span>
+        <button type="button" class="alert-cta-btn" onclick="openAlertDrawer()">
+          <span>Send Choices &amp; Alert</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Greeting -->
+    <section class="hero-header">
+      <div class="hero-date-badge">❄ Sunday, Dec 20 — Tuesday, Dec 22 • Houston ❄</div>
+      <h1>For the loveliest wife and mom - Happiest Birthday, Gytri!</h1>
+      <p>
+        Review each day’s summary, preview venues right on Google Maps, and expand any activity below to select (or tap again to deselect) your favorites. Once your picks are ready, tap <strong>Send Choices &amp; Alert</strong> so Rohan receives every choice and booking link right away.
+      </p>
+    </section>
+
+    <!-- 3-Day Overview Summaries -->
+    <div class="section-heading">
+      <h2>Three-Day Celebration Overview</h2>
+      <span>Your starlit weekend-to-birthday flow at a glance</span>
+    </div>
+    <section class="summary-grid">
+      <article class="summary-card">
+        <div>
+          <span class="summary-day-tag tag-d1">Day 1 • Sunday, Dec 20</span>
+          <h3>Brunch, Kids’ Adventure &amp; Date Night</h3>
+          <p>Start with a relaxed family brunch, let the kids burn off energy at an interactive Houston spot, and dress up for a romantic evening of live music, cocktails, and dinner for two.</p>
+        </div>
+        <a href="#day1" class="jump-link">Explore Day 1 Choices →</a>
+      </article>
+
+      <article class="summary-card">
+        <div>
+          <span class="summary-day-tag tag-d2">Day 2 • Monday, Dec 21</span>
+          <h3>Slow Morning, Family Outing &amp; Home Feast</h3>
+          <p>Ease into Monday together, enjoy a couple-friendly creative or nature outing where the kids are welcome, and unwind at home while Rohan cooks your chosen beef-free dinner.</p>
+        </div>
+        <a href="#day2" class="jump-link">Explore Day 2 Choices →</a>
+      </article>
+
+      <article class="summary-card">
+        <div>
+          <span class="summary-day-tag tag-d3">Day 3 • Tuesday, Dec 22 (Birthday!)</span>
+          <h3>Breakfast in Bed, Solo Spa &amp; Birthday Dinner</h3>
+          <p>Wake up to birthday breakfast in bed, slip away for an unhurried solo massage and pampering session, and celebrate together over a cozy, romantic dinner for all four of us.</p>
+        </div>
+        <a href="#day3" class="jump-link">Explore Day 3 Choices →</a>
+      </article>
+    </section>
+
+    <!-- Google Maps Explorer -->
+    <section class="map-section" aria-label="Google Maps View">
+      <div class="section-heading">
+        <h2>Explore Venues on Google Maps</h2>
+        <span>Tap any venue below to view it directly on Google Maps</span>
+      </div>
+      <div class="map-controls">
+        <button type="button" class="map-filter-btn active" onclick="filterMap('all', this)">All Days</button>
+        <button type="button" class="map-filter-btn" onclick="filterMap('day1', this)">Day 1 (Dec 20)</button>
+        <button type="button" class="map-filter-btn" onclick="filterMap('day2', this)">Day 2 (Dec 21)</button>
+        <button type="button" class="map-filter-btn" onclick="filterMap('day3', this)">Day 3 (Dec 22)</button>
+      </div>
+      <div class="map-layout">
+        <div class="gmap-frame-wrap">
+          <div class="gmap-banner">
+            <div>
+              <strong id="gmapActiveName" style="color:var(--gold-champagne);">Rainbow Lodge, Houston</strong>
+              <div id="gmapActiveAddr" style="font-size:0.76rem; color:var(--ink-muted);">2011 Ella Blvd, Houston, TX</div>
+            </div>
+            <a id="gmapExternalBtn" href="https://www.google.com/maps/search/?api=1&query=Rainbow+Lodge+2011+Ella+Blvd+Houston" target="_blank" rel="noopener noreferrer" class="ext-link">Open in Google Maps App ↗</a>
+          </div>
+          <iframe
+            id="googleMapIframe"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Rainbow+Lodge+2011+Ella+Blvd+Houston+TX&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            title="Houston Celebration Venue Map">
+          </iframe>
+        </div>
+        <div class="map-legend-panel" id="mapVenueList"></div>
+      </div>
+    </section>
+
+    <!-- Expandable Day-by-Day Itinerary -->
+    <div id="itineraryContainer"></div>
+  </div>
+
+  <!-- Backdrop -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeAllDrawers()"></div>
+
+  <!-- Side Panel 1: Option Detail Inspector -->
+  <aside class="side-drawer" id="detailDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="slot-time" id="detailSlotLabel">Day &amp; Time</div>
+        <h3 id="detailTitle">Option Name</h3>
+      </div>
+      <button type="button" class="close-drawer-btn" onclick="closeAllDrawers()" aria-label="Close panel">✕</button>
+    </div>
+    <div class="drawer-body" id="detailBody"></div>
+    <div class="drawer-foot">
+      <button type="button" class="primary-full-btn" id="detailSelectBtn">Choose This Option</button>
+      <a class="sec-btn" id="detailExternalLink" href="#" target="_blank" rel="noopener noreferrer">Open Venue / Google Maps ↗</a>
+    </div>
+  </aside>
+
+  <!-- Side Panel 2: Final Summary & Instant Alert to Rohan -->
+  <aside class="side-drawer" id="alertDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="slot-time">Ready for Reservations</div>
+        <h3>Send Choices to Rohan</h3>
+      </div>
+      <button type="button" class="close-drawer-btn" onclick="closeAllDrawers()" aria-label="Close panel">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-box">
+        <h4>Your Selected Itinerary (Dec 20–22)</h4>
+        <div id="selectedSummaryList" style="font-size:0.88rem; display:flex; flex-direction:column; gap:8px; margin-top:8px;"></div>
+      </div>
+
+      <div class="drawer-box">
+        <h4>Special Birthday Wishes or Cravings</h4>
+        <textarea id="wifeNotes" rows="3" placeholder="Any cocktail craving, massage focus area, dessert wish, or timing preference..."></textarea>
+      </div>
+
+      <div class="drawer-box">
+        <h4>Instant Alert Recipient (Rohan)</h4>
+        <p style="font-size:0.8rem; color:var(--ink-muted); margin-bottom:8px;">
+          Your alert includes every chosen activity along with direct booking &amp; Google Maps links.
+        </p>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <input type="email" id="rohanEmail" placeholder="Rohan's Email (optional)" />
+          <input type="tel" id="rohanPhone" placeholder="Rohan's Phone for SMS / WhatsApp (optional)" />
+        </div>
+      </div>
+    </div>
+    <div class="drawer-foot">
+      <button type="button" class="primary-full-btn" onclick="sendEmailAlert()">Send Instant Email Alert to Rohan</button>
+      <div class="secondary-grid">
+        <button type="button" class="sec-btn" onclick="sendSmsAlert()">Send Text / SMS Alert</button>
+        <button type="button" class="sec-btn" onclick="copyItineraryAlert()">Copy Selections + Links</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toastMsg"></div>
+
+  <script>
+    const ITINERARY_DATA = [
+      {
+        dayId: "day1",
+        dayTitle: "Day 1 — Sunday, December 20",
+        daySubtitle: "Family Brunch • Kids' Adventure • Date Night",
+        barClass: "",
+        slots: [
+          {
+            id: "d1_brunch",
+            time: "10:00 AM – 11:30 AM",
+            title: "Sunday Family Brunch",
+            intro: "Kick off your birthday celebration with a relaxed family brunch before our afternoon adventure.",
+            options: [
+              {
+                id: "jordyns",
+                name: "Jordyn's Brunch Cafe",
+                area: "The Heights • 191 Heights Blvd",
+                hours: "Sun 9:00 AM – 6:00 PM",
+                desc: "Bright, welcoming Heights brunch spot with generous sweet and savory plates, kid-friendly classics, and celebratory mimosas.",
+                vibe: "Warm, family-friendly & upbeat",
+                link: "https://www.google.com/maps/search/?api=1&query=Jordyn's+Brunch+Cafe+191+Heights+Blvd+Houston",
+                mapQuery: "Jordyn's Brunch Cafe 191 Heights Blvd Houston TX"
+              },
+              {
+                id: "hull_oak",
+                name: "Hull & Oak",
+                area: "Downtown • 1070 Dallas St",
+                hours: "Sun 6:30 AM – 2:00 PM",
+                desc: "Polished yet relaxed southern brunch atmosphere in Downtown Houston with refined comfort dishes and spacious seating.",
+                vibe: "Refined southern comfort",
+                link: "https://www.google.com/maps/search/?api=1&query=Hull+and+Oak+1070+Dallas+St+Houston",
+                mapQuery: "Hull and Oak 1070 Dallas St Houston TX"
+              },
+              {
+                id: "honey_hole",
+                name: "The Honey Hole",
+                area: "Uptown / Galleria • 2327 Post Oak Blvd",
+                hours: "Sun 9:00 AM – 7:00 PM",
+                desc: "Lively Uptown brunch destination known for creative plates, celebratory energy, and flexible all-day brunch hours.",
+                vibe: "Vibrant & celebratory",
+                link: "https://www.google.com/maps/search/?api=1&query=The+Honey+Hole+2327+Post+Oak+Blvd+Houston",
+                mapQuery: "The Honey Hole 2327 Post Oak Blvd Houston TX"
+              },
+              {
+                id: "mo_brunch",
+                name: "Mo' Brunch + Brews",
+                area: "Museum District • 1201 Southmore Blvd",
+                hours: "Sun 8:00 AM – 6:00 PM",
+                desc: "Warm, vinyl-spinning Museum District spot with flavorful dishes right next to our afternoon museum options.",
+                vibe: "Soulful, cozy & steps from museums",
+                link: "https://www.google.com/maps/search/?api=1&query=Mo+Brunch+Brews+1201+Southmore+Blvd+Houston",
+                mapQuery: "Mo Brunch Brews 1201 Southmore Blvd Houston TX"
+              }
+            ]
+          },
+          {
+            id: "d1_kids",
+            time: "1:00 PM – 3:30 PM",
+            title: "Afternoon Kids' Activity",
+            intro: "Fun, weather-proof interactive experiences for the kids so everyone has a blast before date night.",
+            options: [
+              {
+                id: "childrens_museum",
+                name: "Children's Museum Houston",
+                area: "Museum District • 1500 Binz St",
+                hours: "Sun 9:00 AM – 5:00 PM",
+                desc: "Hands-on indoor playground featuring Kidtropolis, Bubble Lab, and interactive science zones.",
+                vibe: "High-energy interactive play",
+                link: "https://www.cmhouston.org/",
+                mapQuery: "Children's Museum Houston 1500 Binz St Houston TX"
+              },
+              {
+                id: "hmns",
+                name: "Houston Museum of Natural Science",
+                area: "Hermann Park • 5555 Hermann Park Dr",
+                hours: "Sun 9:00 AM – 5:30 PM",
+                desc: "Explore the Hall of Paleontology, Cockrell Butterfly Center, and Burke Baker Planetarium together.",
+                vibe: "Awe-inspiring for kids & adults",
+                link: "https://www.hmns.org/",
+                mapQuery: "Houston Museum of Natural Science 5555 Hermann Park Dr Houston TX"
+              },
+              {
+                id: "illusions",
+                name: "Museum of Illusions Houston",
+                area: "Galleria • 5060 W Alabama St",
+                hours: "Sun 10:00 AM – 8:00 PM",
+                desc: "Fast-paced 60–90 minute walk-through of optical illusions and playful family photo rooms.",
+                vibe: "Playful & easy afternoon pace",
+                link: "https://moihouston.com/",
+                mapQuery: "Museum of Illusions Houston 5060 W Alabama St Houston TX"
+              },
+              {
+                id: "time_mission",
+                name: "Time Mission - Houston",
+                area: "Spring Branch / Marq*E • 7620 Katy Fwy",
+                hours: "Sun 10:00 AM – 10:00 PM",
+                desc: "Team-based portal adventure challenges where all four of us collaborate to beat the clock.",
+                vibe: "Active family team adventure",
+                link: "https://timemission.com/houston",
+                mapQuery: "Time Mission 7620 Katy Fwy Houston TX"
+              }
+            ]
+          },
+          {
+            id: "d1_datenight",
+            time: "7:00 PM – 10:30 PM",
+            title: "Date Night: Entertainment, Cocktails & Dinner",
+            intro: "Babysitter arranged! Just the two of us for live music, craft cocktails, and an unforgettable dinner.",
+            options: [
+              {
+                id: "docs",
+                name: "Doc's Jazz Club & Dining",
+                area: "Montrose • 1201 Westheimer Rd",
+                hours: "Sun 5:00 PM – 10:00 PM",
+                desc: "Intimate, upscale jazz club and dining room combining live music, craft cocktails, and a full dinner menu under one romantic roof.",
+                vibe: "Classic live jazz & candlelit dining",
+                link: "https://www.google.com/maps/search/?api=1&query=Doc's+1201+Westheimer+Rd+Houston",
+                mapQuery: "Doc's 1201 Westheimer Rd Houston TX"
+              },
+              {
+                id: "sante",
+                name: "Santé Lounge",
+                area: "Upper Kirby • 2309 Richmond Ave",
+                hours: "Sun 4:00 PM – 2:00 AM",
+                desc: "Moody, velvet-draped cocktail and wine lounge with live entertainment, plush seating, and elevated small plates.",
+                vibe: "Velvet, candlelit & intimate",
+                link: "https://www.google.com/maps/search/?api=1&query=Sante+2309+Richmond+Ave+Houston",
+                mapQuery: "Sante 2309 Richmond Ave Houston TX"
+              },
+              {
+                id: "unforgettable",
+                name: "Unforgettable Kitchen and Cocktails",
+                area: "Washington Ave • 5922 Washington Ave",
+                hours: "Sun 11:00 AM – 12:00 AM",
+                desc: "Vibrant dining paired with signature craft cocktails and lively Sunday evening energy.",
+                vibe: "Lively, celebratory night out",
+                link: "https://www.google.com/maps/search/?api=1&query=Unforgettable+Kitchen+and+Cocktails+5922+Washington+Ave+Houston",
+                mapQuery: "Unforgettable Kitchen and Cocktails 5922 Washington Ave Houston TX"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        dayId: "day2",
+        dayTitle: "Day 2 — Monday, December 21",
+        daySubtitle: "Slow Morning • Couple's Activity (Kids Welcome) • Home-Cooked Dinner",
+        barClass: "d2-bar",
+        slots: [
+          {
+            id: "d2_activity",
+            time: "11:00 AM – 1:30 PM",
+            title: "Couple's Activity Where Kids Are Welcome",
+            intro: "After a slow, unhurried morning at home, choose an inspiring midday outing we can enjoy together with the kids.",
+            options: [
+              {
+                id: "arboretum",
+                name: "Houston Arboretum & Nature Center",
+                area: "Memorial Park • 4501 Woodway Dr",
+                hours: "Mon 7:00 AM – 6:00 PM",
+                desc: "155 acres of peaceful wooded trails, boardwalks, and ponds—walk hand-in-hand while the kids explore nature.",
+                vibe: "Serene crisp December stroll",
+                link: "https://houstonarboretum.org/",
+                mapQuery: "Houston Arboretum and Nature Center 4501 Woodway Dr Houston TX"
+              },
+              {
+                id: "color_factory",
+                name: "Color Factory Houston",
+                area: "Upper Kirby • 3303 Kirby Dr",
+                hours: "Mon 10:00 AM – 4:00 PM",
+                desc: "Joyful, interactive multi-sensory art installations with complimentary digital keepsake photos of our family.",
+                vibe: "Playful, artistic & photo-ready",
+                link: "https://www.colorfactory.co/locations/houston",
+                mapQuery: "Color Factory Houston 3303 Kirby Dr Houston TX"
+              },
+              {
+                id: "pottery_studio",
+                name: "Pottery Studio 1 Houston",
+                area: "EaDo • 1701 Webster St Ste C",
+                hours: "Mon 10:00 AM – 10:00 PM",
+                desc: "Hands-on ceramic and wheel-throwing session where you and I can craft keepsake mugs while the kids shape clay.",
+                vibe: "Creative & tactile keepsake",
+                link: "https://www.google.com/maps/search/?api=1&query=Pottery+Studio+1+1701+Webster+St+Houston",
+                mapQuery: "Pottery Studio 1 1701 Webster St Houston TX"
+              },
+              {
+                id: "four_circle",
+                name: "Four Circle Studio",
+                area: "The Heights • 825 Studewood St",
+                hours: "Mon 9:00 AM – 9:00 PM",
+                desc: "Welcoming Heights creative studio for guided art and craft sessions with zero cleanup at home.",
+                vibe: "Cozy neighborhood creativity",
+                link: "https://www.google.com/maps/search/?api=1&query=Four+Circle+Studio+825+Studewood+St+Houston",
+                mapQuery: "Four Circle Studio 825 Studewood St Houston TX"
+              }
+            ]
+          },
+          {
+            id: "d2_homedinner",
+            time: "6:30 PM – 8:30 PM",
+            title: "At-Home Candlelit Dinner Cooked by Rohan (Beef-Free)",
+            intro: "Stay cozy in comfy clothes while Rohan prepares a restaurant-worthy, beef-free dinner at home for the family.",
+            options: [
+              {
+                id: "salmon_orzo",
+                name: "Herb-Crusted Salmon & Lemon-Dill Orzo",
+                area: "Chef Rohan's Kitchen • At Home",
+                hours: "Served at 6:30 PM",
+                desc: "Crisp-skinned pan-seared salmon fillets over warm buttery lemon-dill orzo with sweet peas, Parmesan, and roasted asparagus.",
+                vibe: "Light, bright & elegant",
+                link: ""
+              },
+              {
+                id: "tuscan_chicken",
+                name: "Tuscan Garlic Butter Chicken & Creamy Polenta",
+                area: "Chef Rohan's Kitchen • At Home",
+                hours: "Served at 6:30 PM",
+                desc: "Tender chicken in a rich sun-dried tomato, garlic, and baby spinach cream sauce served over velvety polenta or angel hair.",
+                vibe: "Rich, cozy & aromatic",
+                link: ""
+              },
+              {
+                id: "squash_ravioli",
+                name: "Brown Butter Sage Butternut Squash Ravioli",
+                area: "Chef Rohan's Kitchen • At Home",
+                hours: "Served at 6:30 PM",
+                desc: "Artisanal squash ravioli tossed in nutty brown butter and crispy sage leaves, finished with toasted pine nuts.",
+                vibe: "Warm seasonal vegetarian indulgence",
+                link: ""
+              },
+              {
+                id: "saffron_risotto",
+                name: "Spanish Garlic Shrimp & Scallop Saffron Risotto",
+                area: "Chef Rohan's Kitchen • At Home",
+                hours: "Served at 6:30 PM",
+                desc: "Seared sea scallops and sweet shrimp over creamy saffron-infused arborio rice with sweet bell peppers and peas.",
+                vibe: "Special-occasion coastal feast",
+                link: ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        dayId: "day3",
+        dayTitle: "Day 3 — Tuesday, December 22 (Your Birthday!)",
+        daySubtitle: "Breakfast in Bed • Solo Spa & Pampering • Cozy Family Birthday Dinner",
+        barClass: "d3-bar",
+        slots: [
+          {
+            id: "d3_breakfast",
+            time: "8:30 AM – 9:30 AM",
+            title: "Birthday Morning Breakfast in Bed",
+            intro: "Start your birthday morning wrapped in cozy blankets with hot coffee/tea and your favorite breakfast treat delivered by Rohan and the kids.",
+            options: [
+              {
+                id: "berry_crepes",
+                name: "Warm Berry-Mascarpone Crepes & Latte",
+                area: "In Bed • Delivered with Birthday Cards",
+                hours: "8:30 AM",
+                desc: "Delicate crepes filled with lightly sweetened vanilla mascarpone, fresh berries, warm maple drizzle, and your favorite morning drink.",
+                vibe: "Parisian birthday morning",
+                link: ""
+              },
+              {
+                id: "brioche_toast",
+                name: "Cinnamon Brioche French Toast & Fresh Fruit",
+                area: "In Bed • Delivered with Birthday Cards",
+                hours: "8:30 AM",
+                desc: "Golden thick-cut brioche French toast dusted with powdered sugar, seasonal berries, and freshly brewed coffee or matcha.",
+                vibe: "Classic warm comfort",
+                link: ""
+              },
+              {
+                id: "savory_avocado",
+                name: "Artisan Sourdough Avocado & Soft-Scrambled Eggs",
+                area: "In Bed • Delivered with Birthday Cards",
+                hours: "8:30 AM",
+                desc: "Toasted country sourdough topped with smashed avocado, flaky sea salt, fluffy eggs, and fresh-squeezed juice.",
+                vibe: "Fresh, savory & nourishing",
+                link: ""
+              }
+            ]
+          },
+          {
+            id: "d3_spa",
+            time: "1:00 PM – 3:30 PM",
+            title: "Solo Massage & Pampering Retreat for You",
+            intro: "Rohan has full kid duty—slip away for pure quiet, relaxation, and birthday pampering.",
+            options: [
+              {
+                id: "sanctuary_spa",
+                name: "Sanctuary Spa",
+                area: "River Oaks • 1701 S Shepherd Dr",
+                hours: "Tue 9:00 AM – 8:00 PM",
+                desc: "Full-service River Oaks day spa with tranquil relaxation lounges, customized massages, facials, and hydrotherapy.",
+                vibe: "Classic full-service luxury retreat",
+                link: "https://www.sanctuaryspa.com/",
+                mapQuery: "Sanctuary Spa 1701 S Shepherd Dr Houston TX"
+              },
+              {
+                id: "blossom_massage",
+                name: "Blossom Massage Urban Spa & Retreat",
+                area: "Rice Military • 1416 Durham Dr",
+                hours: "Tue 10:00 AM – 8:00 PM",
+                desc: "Quiet neighborhood sanctuary known for deeply restorative therapeutic massage and custom skincare rituals.",
+                vibe: "Unhurried, deeply soothing",
+                link: "https://www.google.com/maps/search/?api=1&query=Blossom+Massage+Urban+Spa+1416+Durham+Dr+Houston",
+                mapQuery: "Blossom Massage Urban Spa 1416 Durham Dr Houston TX"
+              },
+              {
+                id: "petite_retreat",
+                name: "The Petite Retreat Day Spa",
+                area: "Memorial Park • 210 Westcott St",
+                hours: "Tue 10:00 AM – 8:00 PM",
+                desc: "Intimate boutique day spa nestled near Memorial Park offering hot stone massages, reflexology, and pampering packages.",
+                vibe: "Boutique, cozy & tucked away",
+                link: "https://www.google.com/maps/search/?api=1&query=The+Petite+Retreat+210+Westcott+St+Houston",
+                mapQuery: "The Petite Retreat 210 Westcott St Houston TX"
+              }
+            ]
+          },
+          {
+            id: "d3_dinner",
+            time: "6:30 PM – 8:30 PM",
+            title: "Cozy & Romantic Birthday Dinner for All Four of Us",
+            intro: "The grand finale—a warm, romantic birthday dinner where all four of us celebrate you.",
+            options: [
+              {
+                id: "rainbow_lodge",
+                name: "Rainbow Lodge",
+                area: "The Heights / Bayou • 2011 Ella Blvd",
+                hours: "Tue 11:00 AM – 10:00 PM",
+                desc: "Historic log cabin on manicured grounds with glowing fireplaces, twinkling holiday lights, and warm family hospitality.",
+                vibe: "Magical fireside winter cabin",
+                link: "https://www.rainbow-lodge.com/",
+                mapQuery: "Rainbow Lodge 2011 Ella Blvd Houston TX"
+              },
+              {
+                id: "mastrantos",
+                name: "Mastrantos",
+                area: "The Heights • 927 Studewood St",
+                hours: "Tue 5:00 PM – 9:30 PM",
+                desc: "Intimate, warmly lit neighborhood gem serving globally inspired handmade pastas and seasonal dishes loved by adults and kids.",
+                vibe: "Warm, artisanal & intimate",
+                link: "https://www.mastrantos.com/",
+                mapQuery: "Mastrantos 927 Studewood St Houston TX"
+              },
+              {
+                id: "roost",
+                name: "Roost",
+                area: "Montrose • 1972 Fairview St",
+                hours: "Tue 4:30 PM – 9:30 PM",
+                desc: "Charming, candlelit bistro tucked inside a converted Montrose house with heartfelt, seasonal New American dishes.",
+                vibe: "Cozy candlelit neighborhood gem",
+                link: "https://www.iloveroost.com/",
+                mapQuery: "Roost 1972 Fairview St Houston TX"
+              },
+              {
+                id: "hearsay_levy",
+                name: "Hearsay Levy Park",
+                area: "Upper Kirby • 3728 Wakeforest St",
+                hours: "Tue 11:00 AM – 11:00 PM",
+                desc: "Antique-chic chandeliers and exposed brick right beside Levy Park—romantic inside with easy park space for kids.",
+                vibe: "Chic chandeliers & park-side ease",
+                link: "https://hearsaygastrolounge.com/",
+                mapQuery: "Hearsay Levy Park 3728 Wakeforest St Houston TX"
+              }
+            ]
+          }
+        ]
+      }
+    ];
+
+    // State
+    const selections = {};
+    let activeMapFilter = 'all';
+    let activeVenueId = 'rainbow_lodge';
+
+    function openInvitation() {
+      document.getElementById('coverScreen').classList.add('hidden');
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toastMsg');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2800);
+    }
+
+    function renderItinerary() {
+      const container = document.getElementById('itineraryContainer');
+      container.innerHTML = '';
+
+      ITINERARY_DATA.forEach((day, dIdx) => {
+        const daySec = document.createElement('section');
+        daySec.className = 'day-block';
+        daySec.id = day.dayId;
+
+        daySec.innerHTML = `
+          <div class="day-header-bar ${day.barClass}">
+            <div>
+              <h3>${day.dayTitle}</h3>
+              <span>${day.daySubtitle}</span>
+            </div>
+          </div>
+        `;
+
+        day.slots.forEach((slot, sIdx) => {
+          const picked = selections[slot.id];
+          const slotCard = document.createElement('div');
+          slotCard.className = 'slot-card' + (dIdx === 0 && sIdx === 0 ? ' open' : '');
+          slotCard.id = 'slot_' + slot.id;
+
+          const optionsHtml = slot.options.map(opt => {
+            const isSelected = picked && picked.id === opt.id;
+            const linkHtml = opt.link
+              ? `<a class="ext-link" href="${opt.link}" target="_blank" rel="noopener noreferrer">Website / Map ↗</a>`
+              : `<span style="font-size:0.76rem; color:var(--ink-muted);">At Home</span>`;
+
+            return `
+              <div class="option-card ${isSelected ? 'selected' : ''}" id="opt_${opt.id}">
+                <div>
+                  <h4>${opt.name}</h4>
+                  <div class="option-neighborhood">${opt.area} • ${opt.hours}</div>
+                  <p class="option-desc">${opt.desc}</p>
+                </div>
+                <div class="option-actions">
+                  ${linkHtml}
+                  <div class="btn-row">
+                    <button type="button" class="details-btn" onclick="openDetailDrawer('${day.dayId}', '${slot.id}', '${opt.id}')">Details</button>
+                    <button type="button" class="pick-btn" onclick="toggleOption('${slot.id}', '${opt.id}')">
+                      ${isSelected ? '✓ Chosen (Undo)' : 'Choose'}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          slotCard.innerHTML = `
+            <div class="slot-header" onclick="toggleSlot('${slot.id}')">
+              <div class="slot-meta">
+                <span class="slot-time">${slot.time}</span>
+                <span class="slot-title">${slot.title}</span>
+              </div>
+              <div class="slot-status">
+                <span class="chosen-chip ${picked ? 'has-choice' : ''}">
+                  ${picked ? '✓ ' + picked.name : slot.options.length + ' Options'}
+                </span>
+                <span class="expand-icon">▾</span>
+              </div>
+            </div>
+            <div class="slot-body">
+              <p class="slot-intro">${slot.intro}</p>
+              <div class="options-grid">${optionsHtml}</div>
+            </div>
+          `;
+
+          daySec.appendChild(slotCard);
+        });
+
+        container.appendChild(daySec);
+      });
+
+      updateProgress();
+      renderMap();
+    }
+
+    function toggleSlot(slotId) {
+      const card = document.getElementById('slot_' + slotId);
+      if (card) card.classList.toggle('open');
+    }
+
+    function findSlotAndOption(slotId, optionId) {
+      for (const day of ITINERARY_DATA) {
+        for (const slot of day.slots) {
+          if (slot.id === slotId) {
+            const opt = slot.options.find(o => o.id === optionId);
+            return { day, slot, opt };
+          }
+        }
+      }
+      return null;
+    }
+
+    /* Toggle Select / Deselect */
+    function toggleOption(slotId, optionId) {
+      const found = findSlotAndOption(slotId, optionId);
+      if (!found) return;
+
+      const currentlySelected = selections[slotId] && selections[slotId].id === optionId;
+      if (currentlySelected) {
+        delete selections[slotId];
+        showToast(`Deselected "${found.opt.name}"`);
+      } else {
+        selections[slotId] = found.opt;
+        if (found.opt.mapQuery) {
+          focusGoogleMap(found.opt);
+        }
+        showToast(`Selected "${found.opt.name}" for ${found.slot.title}`);
+      }
+
+      renderItinerary();
+      const card = document.getElementById('slot_' + slotId);
+      if (card) card.classList.add('open');
+    }
+
+    function updateProgress() {
+      const totalSlots = ITINERARY_DATA.reduce((acc, d) => acc + d.slots.length, 0);
+      const count = Object.keys(selections).length;
+      document.getElementById('progressPill').textContent = `${count} of ${totalSlots} Chosen`;
+    }
+
+    /* Google Maps Rendering */
+    function focusGoogleMap(opt) {
+      if (!opt || !opt.mapQuery) return;
+      activeVenueId = opt.id;
+      document.getElementById('gmapActiveName').textContent = opt.name;
+      document.getElementById('gmapActiveAddr').textContent = opt.area;
+      document.getElementById('gmapExternalBtn').href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(opt.mapQuery)}`;
+      document.getElementById('googleMapIframe').src = `https://maps.google.com/maps?q=${encodeURIComponent(opt.mapQuery)}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+    }
+
+    function filterMap(dayFilter, btnEl) {
+      activeMapFilter = dayFilter;
+      document.querySelectorAll('.map-filter-btn').forEach(b => b.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+      renderMap();
+    }
+
+    function renderMap() {
+      const venueList = document.getElementById('mapVenueList');
+      venueList.innerHTML = '';
+
+      const dayColors = {
+        day1: '#f29bc1',
+        day2: '#d4bff9',
+        day3: '#f3d59b'
+      };
+
+      ITINERARY_DATA.forEach(day => {
+        if (activeMapFilter !== 'all' && activeMapFilter !== day.dayId) return;
+
+        day.slots.forEach(slot => {
+          slot.options.forEach(opt => {
+            if (!opt.mapQuery) return;
+            const isPicked = selections[slot.id] && selections[slot.id].id === opt.id;
+            const isActive = activeVenueId === opt.id;
+            const color = isPicked ? '#6ee7b7' : dayColors[day.dayId];
+
+            const row = document.createElement('div');
+            row.className = 'map-venue-row' + (isPicked ? ' is-picked' : '') + (isActive ? ' active-pin' : '');
+            row.onclick = () => {
+              focusGoogleMap(opt);
+              renderMap();
+            };
+            row.innerHTML = `
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span class="pin-badge" style="background:${color};"></span>
+                <div>
+                  <div style="font-size:0.86rem; font-weight:700; color:var(--ink-light);">${opt.name} ${isPicked ? '✓' : ''}</div>
+                  <div style="font-size:0.75rem; color:var(--ink-muted);">${day.dayTitle.split('—')[0].trim()} • ${opt.area.split('•')[0].trim()}</div>
+                </div>
+              </div>
+              <button type="button" class="details-btn" style="padding:4px 9px; font-size:0.74rem;" onclick="event.stopPropagation(); openDetailDrawer('${day.dayId}', '${slot.id}', '${opt.id}')">Details</button>
+            `;
+            venueList.appendChild(row);
+          });
+        });
+      });
+    }
+
+    /* Side Panel 1: Option Details */
+    function openDetailDrawer(dayId, slotId, optionId) {
+      const found = findSlotAndOption(slotId, optionId);
+      if (!found) return;
+
+      if (found.opt.mapQuery) {
+        focusGoogleMap(found.opt);
+      }
+
+      document.getElementById('detailSlotLabel').textContent = `${found.day.dayTitle} • ${found.slot.time}`;
+      document.getElementById('detailTitle').textContent = found.opt.name;
+      document.getElementById('detailBody').innerHTML = `
+        <div class="drawer-box">
+          <h4>Location &amp; Hours</h4>
+          <p style="font-size:0.9rem;"><strong>${found.opt.area}</strong><br/>Hours: ${found.opt.hours}</p>
+        </div>
+        <div class="drawer-box">
+          <h4>Why It Fits Your Celebration</h4>
+          <p style="font-size:0.92rem;">${found.opt.desc}</p>
+        </div>
+        <div class="drawer-box">
+          <h4>Atmosphere &amp; Vibe</h4>
+          <p style="font-size:0.9rem; color:var(--gold-champagne); font-weight:600;">${found.opt.vibe}</p>
+        </div>
+      `;
+
+      const selectBtn = document.getElementById('detailSelectBtn');
+      const isPicked = selections[slotId] && selections[slotId].id === optionId;
+      selectBtn.textContent = isPicked ? 'Deselect This Option' : `Choose ${found.opt.name}`;
+      selectBtn.onclick = () => {
+        toggleOption(slotId, optionId);
+        closeAllDrawers();
+      };
+
+      const extLink = document.getElementById('detailExternalLink');
+      if (!found.opt.link) {
+        extLink.style.display = 'none';
+      } else {
+        extLink.style.display = 'block';
+        extLink.href = found.opt.link;
+      }
+
+      document.getElementById('drawerBackdrop').classList.add('open');
+      document.getElementById('detailDrawer').classList.add('open');
+    }
+
+    /* Side Panel 2: Final Summary & Alert to Rohan */
+    function openAlertDrawer() {
+      const listEl = document.getElementById('selectedSummaryList');
+      listEl.innerHTML = '';
+
+      ITINERARY_DATA.forEach(day => {
+        day.slots.forEach(slot => {
+          const picked = selections[slot.id];
+          const item = document.createElement('div');
+          item.style.padding = '8px 10px';
+          item.style.borderRadius = '8px';
+          item.style.background = picked ? 'rgba(16, 185, 129, 0.14)' : 'rgba(255, 255, 255, 0.04)';
+          item.style.border = '1px solid var(--border-rose)';
+          item.innerHTML = `
+            <div style="font-size:0.75rem; font-weight:700; color:var(--rose-glow);">${day.dayTitle.split('—')[0].trim()} • ${slot.time}</div>
+            <div style="font-weight:600; color:var(--ink-light);">${slot.title}: <span style="color:${picked ? 'var(--mint-picked)' : 'var(--gold-champagne)'};">${picked ? picked.name : 'Not chosen yet'}</span></div>
+          `;
+          listEl.appendChild(item);
+        });
+      });
+
+      document.getElementById('drawerBackdrop').classList.add('open');
+      document.getElementById('alertDrawer').classList.add('open');
+    }
+
+    function closeAllDrawers() {
+      document.getElementById('drawerBackdrop').classList.remove('open');
+      document.getElementById('detailDrawer').classList.remove('open');
+      document.getElementById('alertDrawer').classList.remove('open');
+    }
+
+    function buildAlertMessage() {
+      const lines = [
+        "Hi Rohan! Here are Gytri's Birthday Celebration choices (Dec 20–22):",
+        ""
+      ];
+      ITINERARY_DATA.forEach(day => {
+        lines.push(day.dayTitle);
+        day.slots.forEach(slot => {
+          const picked = selections[slot.id];
+          if (picked) {
+            const linkPart = picked.link ? ` — Book/Map: ${picked.link}` : "";
+            lines.push(`• ${slot.time} (${slot.title}): ${picked.name}${linkPart}`);
+          } else {
+            lines.push(`• ${slot.time} (${slot.title}): Surprise me!`);
+          }
+        });
+        lines.push("");
+      });
+      const notes = document.getElementById('wifeNotes').value.trim();
+      if (notes) {
+        lines.push("Special Birthday Notes / Cravings:");
+        lines.push(notes);
+      }
+      return lines.join("\n");
+    }
+
+    function sendEmailAlert() {
+      const email = document.getElementById('rohanEmail').value.trim();
+      const subject = encodeURIComponent("Gytri's Birthday Itinerary Choices (Dec 20–22) — Ready to Book!");
+      const body = encodeURIComponent(buildAlertMessage());
+      window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
+      showToast("Opening email alert with Gytri's choices & links!");
+    }
+
+    function sendSmsAlert() {
+      const phone = document.getElementById('rohanPhone').value.trim();
+      const body = encodeURIComponent(buildAlertMessage());
+      window.location.href = `sms:${phone}?body=${body}`;
+      showToast("Opening SMS alert with Gytri's choices & links!");
+    }
+
+    function copyItineraryAlert() {
+      const msg = buildAlertMessage();
+      navigator.clipboard.writeText(msg).then(() => {
+        showToast("Copied Gytri's choices & booking links!");
+      });
+    }
+
+    // Initialize
+    renderItinerary();
+  </script>
+</body>
+</html>
